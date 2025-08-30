@@ -11,7 +11,7 @@ const fontSans = FontSans({
 });
 
 export const metadata: Metadata = {
-  title: 'SQL Parser',
+  title: 'InBrowserSQL',
   description: 'Parse SQL and analyze CSV data',
 };
 

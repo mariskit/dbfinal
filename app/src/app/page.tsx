@@ -32,7 +32,7 @@ export default function HomePage() {
       <div className="w-full max-w-5xl space-y-8">
         <header className="text-center">
           <h1 className="text-4xl font-bold tracking-tight text-foreground">
-            Browser SQL Engine
+            InBrowserSQL: Browser SQL Engine
           </h1>
           <p className="mt-2 text-lg text-muted-foreground">
             Load CSV data and execute SQL queries entirely in your browser

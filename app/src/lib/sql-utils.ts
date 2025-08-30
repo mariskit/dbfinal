@@ -1,4 +1,3 @@
-// src/lib/sql-utils.ts
 import initSqlJs, { Database, QueryExecResult } from 'sql.js';
 import { useEffect, useState } from 'react';
 
